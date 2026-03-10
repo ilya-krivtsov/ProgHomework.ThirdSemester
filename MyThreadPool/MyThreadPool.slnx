@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MyThreadPool.Tests/MyThreadPool.Tests.csproj" />
+  <Project Path="MyThreadPool/MyThreadPool.csproj" />
+</Solution>
